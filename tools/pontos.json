@@ -1,0 +1,21 @@
+[
+{"id":"vila","n":"El Chaltén","lat":-49.3315,"lon":-72.8863,"el":400,"x":"open","g":"base"},
+{"id":"salto","n":"Chorrillo del Salto","lat":-49.2957,"lon":-72.9071,"el":450,"x":"shelter","g":"short","trail":"salto"},
+{"id":"condores","n":"Mirador de los Cóndores","lat":-49.3395,"lon":-72.8804,"el":500,"x":"exposed","g":"short","trail":"condores"},
+{"id":"aguilas","n":"Mirador de las Águilas","lat":-49.3503,"lon":-72.8710,"el":520,"x":"exposed","g":"short","trail":"condores"},
+{"id":"vueltas","n":"Mirador Río de las Vueltas","lat":-49.3165,"lon":-72.8987,"el":500,"x":"open","g":"short"},
+{"id":"capri","n":"Laguna Capri","lat":-49.3022,"lon":-72.9300,"el":760,"x":"open","g":"fitz","trail":"capri"},
+{"id":"madre","n":"Lagunas Madre e Hija","lat":-49.3016,"lon":-72.9498,"el":770,"x":"open","g":"fitz"},
+{"id":"poincenot","n":"Campamento Poincenot","lat":-49.2812,"lon":-72.9610,"el":745,"x":"shelter","g":"fitz","trail":"tres"},
+{"id":"piedras","n":"Mirador Piedras Blancas","lat":-49.2751,"lon":-72.9526,"el":700,"x":"open","g":"fitz"},
+{"id":"tres","n":"Laguna de los Tres","lat":-49.2806,"lon":-72.9841,"el":1160,"x":"exposed","g":"fitz","trail":"tres"},
+{"id":"torre","n":"Laguna Torre","lat":-49.3301,"lon":-72.9889,"el":640,"x":"exposed","g":"torre","trail":"torre"},
+{"id":"maestri","n":"Mirador Maestri","lat":-49.3166,"lon":-73.0049,"el":785,"x":"exposed","g":"torre","trail":"torre"},
+{"id":"pliegue","n":"Loma del Pliegue Tumbado","lat":-49.3594,"lon":-72.9675,"el":1500,"x":"exposed","g":"sul","trail":"pliegue"},
+{"id":"toro","n":"Laguna Toro","lat":-49.3854,"lon":-73.0452,"el":670,"x":"open","g":"sul","trail":"toro"},
+{"id":"viento","n":"Paso del Viento","lat":-49.3961,"lon":-73.1144,"el":1415,"x":"exposed","g":"sul"},
+{"id":"pasohuemul","n":"Paso Huemul","lat":-49.4873,"lon":-73.0161,"el":1015,"x":"exposed","g":"sul"},
+{"id":"azul","n":"Laguna Azul (Los Huemules)","lat":-49.2125,"lon":-72.9743,"el":590,"x":"open","g":"norte"},
+{"id":"huemul","n":"Glaciar Huemul","lat":-49.0723,"lon":-72.9011,"el":740,"x":"open","g":"norte","trail":"huemul"},
+{"id":"desierto","n":"Lago del Desierto","lat":-49.0837,"lon":-72.8931,"el":520,"x":"open","g":"norte"}
+]

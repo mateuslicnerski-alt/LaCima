@@ -1,0 +1,44 @@
+name: viento
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: viento
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - run: pip install -r tools/requirements.txt
+      - run: python3 -m unittest discover -s tools -p 'test_*.py'
+      - name: Gerar viento.json
+        run: python3 tools/viento.py --saida "$RUNNER_TEMP/viento.json"
+      - name: Publicar no ramo dados (um commit só, sem tocar no main)
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          set -euo pipefail
+          blob=$(git hash-object -w "$RUNNER_TEMP/viento.json")
+          tree=$(printf '100644 blob %s\tviento.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "viento.json $(date -u +%Y-%m-%dT%H:%MZ)")
+          git push --force origin "$commit:refs/heads/dados"
