@@ -437,7 +437,7 @@ function openQR(k){
 const dlg=$('dlg');
 function open(html){$('dlgc').innerHTML=html;if(!dlg.open)dlg.showModal()}
 let tab='trilhas';
-function setTab(id){tab=TABS.includes(id)?id:'trilhas';for(const s of TABS)$('p-'+s).hidden=s!==tab;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));if(location.hash!=='#'+tab)history.replaceState(null,'','#'+tab)}
+function setTab(id){tab=TABS.includes(id)?id:'trilhas';for(const s of TABS)$('p-'+s).hidden=s!==tab;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));if(location.hash!=='#'+tab)try{history.replaceState(null,'','#'+tab)}catch(_){/* dentro do Claude a página não pode mudar o endereço */}}
 const TABS=UI.tabs.map(t=>t[0]);
 function render(){
  document.documentElement.lang=lang;
